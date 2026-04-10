@@ -1,0 +1,25 @@
+
+j
+java:S1192Ÿ"SDefine a constant instead of duplicating this literal "å›¾è¡¨ä¿å­˜å¤±è´¥" 3 times.(Ô»Ù»
+g
+java:S1192ˆ"PDefine a constant instead of duplicating this literal "åŸå§‹æ•°æ®ï¼š" 3 times.(Ï£»û
+i
+java:S1192h"NDefine a constant instead of duplicating this literal "genChartByAi_" 3 times.(äãşåıÿÿÿÿ
+n
+java:S1192d"SDefine a constant instead of duplicating this literal "æ–‡ä»¶åç¼€éæ³•" 3 times.(¨ûÜÂüÿÿÿÿ
+k
+java:S1192`"PDefine a constant instead of duplicating this literal "æ–‡ä»¶è¶…è¿‡ 1M" 3 times.(ö‰ôöÿÿÿÿÿ
+g
+java:S1192€"PDefine a constant instead of duplicating this literal "åˆ†æéœ€æ±‚ï¼š" 3 times.(úåÔà
+Q	java:S125s"<This block of commented-out lines of code should be removed.(à‘ŞŸ
+R	java:S125Ñ"<This block of commented-out lines of code should be removed.(à‘ŞŸ
+I
+java:S1135ö"2Complete the task associated to this TODO comment.(Ó°ç«
+N
+java:S1135"2Complete the task associated to this TODO comment.(º¹¥îşÿÿÿÿ
+Y
+java:S1854¼"=Remove this useless assignment to local variable "biModelId".(ˆ›í”øÿÿÿÿ
+Q
+java:S1481¼".Remove this unused "biModelId" local variable.(ˆ›í”øÿÿÿÿ8¨Äİ²×3
+D
+java:S1144ñ".Remove this unused private "validFile" method.(’‘Âg
